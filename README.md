@@ -123,4 +123,4 @@ venv/lib/python3.6/site-packages/tensorflow_core/python/pywrap_tensorflow_intern
 ```
 
 ## Author
-Jihoon Kim ([@k-jihoon](https://github.com/k-jihoon))
+Jihoon Kim ([@jihoonkr](https://github.com/jihoonkr))
